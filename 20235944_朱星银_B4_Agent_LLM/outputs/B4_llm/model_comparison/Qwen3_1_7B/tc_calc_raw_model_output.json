@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"421\",\"tool_calls\":[]}",
+  "parsed_candidate": {
+    "content": "421",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:24:03+08:00"
+}

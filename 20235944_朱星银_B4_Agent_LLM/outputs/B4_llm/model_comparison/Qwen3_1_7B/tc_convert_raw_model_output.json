@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"* Hello World\\n* Hello World\\n* Hello World\",\"tool_calls\":[]}",
+  "parsed_candidate": {
+    "content": "* Hello World\n* Hello World\n* Hello World",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:24:44+08:00"
+}

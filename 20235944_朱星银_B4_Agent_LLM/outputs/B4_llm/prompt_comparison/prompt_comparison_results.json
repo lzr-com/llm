@@ -1,0 +1,415 @@
+{
+  "experiment": "prompt_strategy_comparison",
+  "started_at": "2026-07-09T10:20:43+08:00",
+  "model": "/root/siton-tmp/agent/configs/model.yaml",
+  "strategies": {
+    "json_in_system": {
+      "strategy": "json_in_system",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": true,
+          "args_correct": false,
+          "fully_correct": false,
+          "actual_tool": "calculator",
+          "actual_args": {
+            "expression": "23 * 17 + 9"
+          },
+          "expected_tool": "calculator",
+          "expected_args": {
+            "expression": "23*17+9"
+          },
+          "elapsed_ms": 9884,
+          "status": "success"
+        },
+        "tc_read": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "file_reader",
+          "actual_args": {
+            "path": "test.txt",
+            "max_chars": null
+          },
+          "expected_tool": "file_reader",
+          "expected_args": {
+            "path": "test.txt"
+          },
+          "elapsed_ms": 6439,
+          "status": "success"
+        },
+        "tc_search": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "local_file_search",
+          "actual_args": {
+            "query": "Agent",
+            "root_dir": "",
+            "file_types": [
+              "txt",
+              "md"
+            ],
+            "top_k": 50
+          },
+          "expected_tool": "local_file_search",
+          "expected_args": {
+            "query": "Agent"
+          },
+          "elapsed_ms": 9037,
+          "status": "success"
+        },
+        "tc_table": {
+          "tool_correct": true,
+          "args_correct": false,
+          "fully_correct": false,
+          "actual_tool": "table_analyzer",
+          "actual_args": {
+            "path": "tables/sample.csv",
+            "max_rows_preview": 10,
+            "describe": true
+          },
+          "expected_tool": "table_analyzer",
+          "expected_args": {
+            "path": "data/tables/sample.csv"
+          },
+          "elapsed_ms": 6918,
+          "status": "success"
+        },
+        "tc_convert": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "format_converter",
+          "actual_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "expected_tool": "format_converter",
+          "expected_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "elapsed_ms": 6554,
+          "status": "success"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "error": "'actual_tool'",
+          "elapsed_ms": 0,
+          "status": "error"
+        }
+      },
+      "metrics": {
+        "total": 6,
+        "fully_correct": 3,
+        "accuracy": 0.5
+      }
+    },
+    "nl_in_system": {
+      "strategy": "nl_in_system",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": true,
+          "args_correct": false,
+          "fully_correct": false,
+          "actual_tool": "calculator",
+          "actual_args": {
+            "expression": "23 * 17 + 9"
+          },
+          "expected_tool": "calculator",
+          "expected_args": {
+            "expression": "23*17+9"
+          },
+          "elapsed_ms": 4016,
+          "status": "success"
+        },
+        "tc_read": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "file_reader",
+          "actual_args": {
+            "path": "test.txt"
+          },
+          "expected_tool": "file_reader",
+          "expected_args": {
+            "path": "test.txt"
+          },
+          "elapsed_ms": 6323,
+          "status": "success"
+        },
+        "tc_search": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "local_file_search",
+          "actual_args": {
+            "query": "Agent",
+            "file_types": [
+              "txt",
+              "md"
+            ]
+          },
+          "expected_tool": "local_file_search",
+          "expected_args": {
+            "query": "Agent"
+          },
+          "elapsed_ms": 7353,
+          "status": "success"
+        },
+        "tc_table": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "table_analyzer",
+          "actual_args": {
+            "path": "data/tables/sample.csv",
+            "max_rows_preview": 10,
+            "describe": true
+          },
+          "expected_tool": "table_analyzer",
+          "expected_args": {
+            "path": "data/tables/sample.csv"
+          },
+          "elapsed_ms": 9151,
+          "status": "success"
+        },
+        "tc_convert": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "format_converter",
+          "actual_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "expected_tool": "format_converter",
+          "expected_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "elapsed_ms": 6882,
+          "status": "success"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": true,
+          "fully_correct": false,
+          "actual_tool": "calculator",
+          "actual_args": {
+            "expression": "sum(range(1, 101))"
+          },
+          "expected_tool": "code_executor",
+          "expected_args": {},
+          "elapsed_ms": 3621,
+          "status": "success"
+        }
+      },
+      "metrics": {
+        "total": 6,
+        "fully_correct": 4,
+        "accuracy": 0.667
+      }
+    },
+    "json_in_user": {
+      "strategy": "json_in_user",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "error": "'actual_tool'",
+          "elapsed_ms": 0,
+          "status": "error"
+        },
+        "tc_read": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "file_reader",
+          "actual_args": {
+            "path": "test.txt"
+          },
+          "expected_tool": "file_reader",
+          "expected_args": {
+            "path": "test.txt"
+          },
+          "elapsed_ms": 3002,
+          "status": "success"
+        },
+        "tc_search": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "local_file_search",
+          "actual_args": {
+            "query": "Agent",
+            "root_dir": "",
+            "file_types": [
+              "txt",
+              "md"
+            ],
+            "top_k": 20
+          },
+          "expected_tool": "local_file_search",
+          "expected_args": {
+            "query": "Agent"
+          },
+          "elapsed_ms": 3971,
+          "status": "success"
+        },
+        "tc_table": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "table_analyzer",
+          "actual_args": {
+            "path": "data/tables/sample.csv",
+            "max_rows_preview": 10,
+            "describe": true
+          },
+          "expected_tool": "table_analyzer",
+          "expected_args": {
+            "path": "data/tables/sample.csv"
+          },
+          "elapsed_ms": 4964,
+          "status": "success"
+        },
+        "tc_convert": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "error": "'actual_tool'",
+          "elapsed_ms": 0,
+          "status": "error"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "error": "'actual_tool'",
+          "elapsed_ms": 0,
+          "status": "error"
+        }
+      },
+      "metrics": {
+        "total": 6,
+        "fully_correct": 3,
+        "accuracy": 0.5
+      }
+    },
+    "few_shot": {
+      "strategy": "few_shot",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "calculator",
+          "actual_args": {
+            "expression": "23*17+9"
+          },
+          "expected_tool": "calculator",
+          "expected_args": {
+            "expression": "23*17+9"
+          },
+          "elapsed_ms": 3558,
+          "status": "success"
+        },
+        "tc_read": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "file_reader",
+          "actual_args": {
+            "path": "test.txt",
+            "max_chars": null
+          },
+          "expected_tool": "file_reader",
+          "expected_args": {
+            "path": "test.txt"
+          },
+          "elapsed_ms": 3762,
+          "status": "success"
+        },
+        "tc_search": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "local_file_search",
+          "actual_args": {
+            "query": "Agent",
+            "root_dir": "/",
+            "file_types": [
+              "txt",
+              "md"
+            ],
+            "top_k": 50
+          },
+          "expected_tool": "local_file_search",
+          "expected_args": {
+            "query": "Agent"
+          },
+          "elapsed_ms": 9772,
+          "status": "success"
+        },
+        "tc_table": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "table_analyzer",
+          "actual_args": {
+            "path": "data/tables/sample.csv",
+            "max_rows_preview": 10,
+            "describe": true
+          },
+          "expected_tool": "table_analyzer",
+          "expected_args": {
+            "path": "data/tables/sample.csv"
+          },
+          "elapsed_ms": 7150,
+          "status": "success"
+        },
+        "tc_convert": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "format_converter",
+          "actual_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "expected_tool": "format_converter",
+          "expected_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "elapsed_ms": 3466,
+          "status": "success"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "error": "'actual_tool'",
+          "elapsed_ms": 0,
+          "status": "error"
+        }
+      },
+      "metrics": {
+        "total": 6,
+        "fully_correct": 5,
+        "accuracy": 0.833
+      }
+    }
+  },
+  "summary": {
+    "json_in_system": 0.5,
+    "nl_in_system": 0.667,
+    "json_in_user": 0.5,
+    "few_shot": 0.833
+  },
+  "completed_at": "2026-07-09T10:23:08+08:00"
+}

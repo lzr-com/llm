@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "# Hello World\n\nThis is a markdown formatted version of \"Hello World\".",
+  "tool_calls": []
+}

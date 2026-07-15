@@ -1,0 +1,10 @@
+[
+    {
+        "role": "system",
+        "content": "You are a helpful assistant with access to tools."
+    },
+    {
+        "role": "user",
+        "content": "我需要你帮我做两件事：\n1) 用计算器算 23*17+9 的结果\n2) 读取 docs/agent_intro.txt 文件并总结三条要点"
+    }
+]

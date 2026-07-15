@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"sum(1,100)\", \"tool_calls\":[]}}",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "JSONDecodeError",
+    "message": "Extra data: line 1 column 42 (char 41)"
+  },
+  "generated_at": "2026-07-09T10:24:44+08:00"
+}

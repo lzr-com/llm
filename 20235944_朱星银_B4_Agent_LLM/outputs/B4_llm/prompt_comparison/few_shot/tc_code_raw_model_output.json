@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"1 到 100 的和为 5050\",\"tool_calls\":[]}\n",
+  "parsed_candidate": {
+    "content": "1 到 100 的和为 5050",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:23:04+08:00"
+}

@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "* Hello World\n* Hello World\n* Hello World",
+  "tool_calls": []
+}

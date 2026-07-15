@@ -1,0 +1,20 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{{\"content\":\"\",\"tool_calls\":[{\"id\":\"call_1\",\"name\":\"calculator\",\"args\":{\"expression\":\"23 * 17 + 9\"}}]}}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_1",
+        "name": "calculator",
+        "args": {
+          "expression": "23 * 17 + 9"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:20:43+08:00"
+}

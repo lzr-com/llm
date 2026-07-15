@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"1. 计算结果：23*17+9 = 400\\n2. 文件内容：Agent 系统通常由模型、工具、记忆和执行循环组成。\\n工具调用让模型能够读取本地文件。\",\"tool_calls\":[]}\n",
+  "parsed_candidate": {
+    "content": "1. 计算结果：23*17+9 = 400\n2. 文件内容：Agent 系统通常由模型、工具、记忆和执行循环组成。\n工具调用让模型能够读取本地文件。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-06-29T13:21:51+08:00"
+}

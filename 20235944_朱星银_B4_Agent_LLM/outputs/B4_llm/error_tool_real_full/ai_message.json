@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "工具调用失败：参数 max_chars 必须是整数类型，但传入为 null。请提供具体的字符数限制（如 2000）重新调用。",
+  "tool_calls": []
+}

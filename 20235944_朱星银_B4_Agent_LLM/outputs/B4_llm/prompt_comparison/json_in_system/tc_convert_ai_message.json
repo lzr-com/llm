@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "format_converter",
+      "args": {
+        "text": "Hello World",
+        "target_format": "markdown"
+      }
+    }
+  ]
+}

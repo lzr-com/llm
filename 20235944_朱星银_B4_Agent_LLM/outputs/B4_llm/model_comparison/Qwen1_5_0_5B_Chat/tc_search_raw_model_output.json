@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"Agent intro.txt\",\"tool_calls\":[{\"id\":\"call_001\",\"name\":\"file_reader\",\"args\":{\"path\":\"docs/agentintro.txt\",\"max_chars\":2000}}]}",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "ValueError",
+    "message": "model output must contain either final content or tool calls, but not both"
+  },
+  "generated_at": "2026-07-09T10:24:57+08:00"
+}

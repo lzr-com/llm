@@ -1,0 +1,26 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"call_001\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"Agent\",\n        \"root_dir\": \"\",\n        \"file_types\": [\"txt\", \"md\"],\n        \"top_k\": 50\n      }\n    }\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "Agent",
+          "root_dir": "",
+          "file_types": [
+            "txt",
+            "md"
+          ],
+          "top_k": 50
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:20:59+08:00"
+}

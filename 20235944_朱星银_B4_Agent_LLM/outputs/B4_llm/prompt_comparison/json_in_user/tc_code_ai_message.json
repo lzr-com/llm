@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "1 到 100 的和是 5050。",
+  "tool_calls": []
+}

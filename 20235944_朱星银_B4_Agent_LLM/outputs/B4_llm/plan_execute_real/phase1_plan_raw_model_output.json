@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"plan\":[{\"step\":1,\"tool\":\"calculator\",\"args\":{\"expression\":\"23*17+9\"},\"reason\":\"计算数学表达式 23*17+9 的结果\"},{\"step\":2,\"tool\":\"file_reader\",\"args\":{\"path\":\"docs/agent_intro.txt\",\"max_chars\":5000},\"reason\":\"读取文件内容以便总结要点\"}],\"content\":\"\"}\n",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "ValueError",
+    "message": "model output JSON contains unknown keys: plan"
+  },
+  "generated_at": "2026-07-09T10:11:30+08:00"
+}

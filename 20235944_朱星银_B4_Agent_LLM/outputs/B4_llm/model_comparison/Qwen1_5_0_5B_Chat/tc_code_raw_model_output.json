@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "为了计算 1 到 100 的和，我们可以使用 Python 的内置函数 `sum()`。这个函数接受一个参数，表示要计算的数字列表。\n\n```python\n# Calculate the sum of the numbers from 1 to 100\ntotal_sum = sum(range(1, 101))\nprint(\"The sum is:\", total_sum)\n```\n\n输出结果：\n```\nThe sum is: 5050\n```\n\n这就是我们计算 1 到 100 的和的结果。",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "JSONDecodeError",
+    "message": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "generated_at": "2026-07-09T10:25:24+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"23 * 17 + 9 = 462\"}",
+  "parsed_candidate": {
+    "content": "23 * 17 + 9 = 462",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:24:46+08:00"
+}

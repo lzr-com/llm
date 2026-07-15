@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"test.txt\",\"tool_calls\":[\"read_test.txt\"]}",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "ValueError",
+    "message": "tool call must be an object"
+  },
+  "generated_at": "2026-07-09T10:24:57+08:00"
+}

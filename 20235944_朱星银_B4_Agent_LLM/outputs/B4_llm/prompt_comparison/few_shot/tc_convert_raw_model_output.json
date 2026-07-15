@@ -1,0 +1,21 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"\",\"tool_calls\":[{\"id\":\"call_001\",\"name\":\"format_converter\",\"args\":{\"text\":\"Hello World\",\"target_format\":\"markdown\"}}]}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "format_converter",
+        "args": {
+          "text": "Hello World",
+          "target_format": "markdown"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:23:01+08:00"
+}

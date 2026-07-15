@@ -1,0 +1,49 @@
+# 多模型对比配置
+# 用于 Extension 3 & 5: 不同模型切换与跨模型工具调用成功率对比
+
+models:
+  Qwen3.5-4B:
+    path: /root/siton-pub/production_practice/CS/assignment_B/Qwen3.5-4B
+    size_gb: 8.8
+    family: Qwen3.5
+    parameters: 4B
+
+  Qwen3.5-0.8B:
+    path: /root/siton-data-1f55405a64d24fe2819a81c90df30517/llm-agent-lab/models/Qwen3.5-0.8B
+    size_gb: 1.7
+    family: Qwen3.5
+    parameters: 0.8B
+
+  Qwen3-1.7B:
+    path: /root/siton-data-1f55405a64d24fe2819a81c90df30517/model/Qwen3-1.7B
+    size_gb: 3.8
+    family: Qwen3
+    parameters: 1.7B
+
+  Qwen3-0.6B:
+    path: /root/siton-data-1f55405a64d24fe2819a81c90df30517/backup/finetune_demo/Qwen3-0.6B
+    size_gb: 1.5
+    family: Qwen3
+    parameters: 0.6B
+
+  Qwen1.5-0.5B-Chat:
+    path: /root/siton-data-1f55405a64d24fe2819a81c90df30517/assignment_A/Qwen1.5-0.5B-Chat
+    size_gb: 1.2
+    family: Qwen1.5
+    parameters: 0.5B
+
+# 对比实验设置
+comparison:
+  test_cases_count: 6
+  metrics:
+    - tool_accuracy
+    - args_accuracy
+    - parse_success_rate
+    - avg_inference_ms
+    - peak_gpu_memory_mb
+
+  prompt_strategies:
+    - json_in_system
+    - nl_in_system
+    - json_in_user
+    - few_shot

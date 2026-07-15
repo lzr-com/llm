@@ -1,0 +1,22 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"call_001\",\n      \"name\": \"table_analyzer\",\n      \"args\": {\n        \"path\": \"tables/sample.csv\",\n        \"max_rows_preview\": 10,\n        \"describe\": true\n      }\n    }\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "table_analyzer",
+        "args": {
+          "path": "tables/sample.csv",
+          "max_rows_preview": 10,
+          "describe": true
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:21:08+08:00"
+}

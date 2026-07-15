@@ -1,0 +1,308 @@
+{
+  "experiment": "cross_model_comparison",
+  "started_at": "2026-07-09T10:23:10+08:00",
+  "models": {
+    "Qwen3.5-4B": {
+      "model": "Qwen3.5-4B",
+      "path": "/root/siton-pub/production_practice/CS/assignment_B/Qwen3.5-4B",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": true,
+          "args_correct": false,
+          "fully_correct": false,
+          "actual_tool": "calculator",
+          "actual_args": {
+            "expression": "23 * 17 + 9"
+          },
+          "expected_tool": "calculator",
+          "expected_args": {
+            "expression": "23*17+9"
+          },
+          "elapsed_ms": 10123,
+          "inference_time_ms": 10123,
+          "status": "success"
+        },
+        "tc_read": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "file_reader",
+          "actual_args": {
+            "path": "test.txt",
+            "max_chars": null
+          },
+          "expected_tool": "file_reader",
+          "expected_args": {
+            "path": "test.txt"
+          },
+          "elapsed_ms": 7569,
+          "inference_time_ms": 7569,
+          "status": "success"
+        },
+        "tc_search": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "local_file_search",
+          "actual_args": {
+            "query": "Agent",
+            "root_dir": "",
+            "file_types": [
+              "txt",
+              "md"
+            ],
+            "top_k": 50
+          },
+          "expected_tool": "local_file_search",
+          "expected_args": {
+            "query": "Agent"
+          },
+          "elapsed_ms": 8724,
+          "inference_time_ms": 8724,
+          "status": "success"
+        },
+        "tc_table": {
+          "tool_correct": true,
+          "args_correct": false,
+          "fully_correct": false,
+          "actual_tool": "table_analyzer",
+          "actual_args": {
+            "path": "tables/sample.csv",
+            "max_rows_preview": 10,
+            "describe": true
+          },
+          "expected_tool": "table_analyzer",
+          "expected_args": {
+            "path": "data/tables/sample.csv"
+          },
+          "elapsed_ms": 7396,
+          "inference_time_ms": 7396,
+          "status": "success"
+        },
+        "tc_convert": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "format_converter",
+          "actual_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "expected_tool": "format_converter",
+          "expected_args": {
+            "text": "Hello World",
+            "target_format": "markdown"
+          },
+          "elapsed_ms": 5583,
+          "inference_time_ms": 5583,
+          "status": "success"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 13495,
+          "inference_time_ms": 13495,
+          "status": "success"
+        }
+      },
+      "metrics": {
+        "total_cases": 6,
+        "parse_success_rate": 1.0,
+        "tool_accuracy": 0.833,
+        "args_accuracy": 0.5,
+        "avg_inference_ms": 8815,
+        "total_elapsed_ms": 52889
+      }
+    },
+    "Qwen3-1.7B": {
+      "model": "Qwen3-1.7B",
+      "path": "/root/siton-data-1f55405a64d24fe2819a81c90df30517/model/Qwen3-1.7B",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 36226,
+          "inference_time_ms": 36226,
+          "status": "success"
+        },
+        "tc_read": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "file_reader",
+          "actual_args": {
+            "path": "test.txt"
+          },
+          "expected_tool": "file_reader",
+          "expected_args": {
+            "path": "test.txt"
+          },
+          "elapsed_ms": 659,
+          "inference_time_ms": 659,
+          "status": "success"
+        },
+        "tc_search": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "local_file_search",
+          "actual_args": {
+            "query": "Agent",
+            "root_dir": ".",
+            "file_types": [
+              "txt",
+              "md"
+            ],
+            "top_k": 10
+          },
+          "expected_tool": "local_file_search",
+          "expected_args": {
+            "query": "Agent"
+          },
+          "elapsed_ms": 1651,
+          "inference_time_ms": 1651,
+          "status": "success"
+        },
+        "tc_table": {
+          "tool_correct": true,
+          "args_correct": true,
+          "fully_correct": true,
+          "actual_tool": "table_analyzer",
+          "actual_args": {
+            "path": "data/tables/sample.csv",
+            "max_rows_preview": 100,
+            "describe": true
+          },
+          "expected_tool": "table_analyzer",
+          "expected_args": {
+            "path": "data/tables/sample.csv"
+          },
+          "elapsed_ms": 2296,
+          "inference_time_ms": 2296,
+          "status": "success"
+        },
+        "tc_convert": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 886,
+          "inference_time_ms": 886,
+          "status": "success"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 1176,
+          "inference_time_ms": 1176,
+          "status": "error"
+        }
+      },
+      "metrics": {
+        "total_cases": 6,
+        "parse_success_rate": 0.833,
+        "tool_accuracy": 0.5,
+        "args_accuracy": 0.5,
+        "avg_inference_ms": 7149,
+        "total_elapsed_ms": 42893
+      }
+    },
+    "Qwen1.5-0.5B-Chat": {
+      "model": "Qwen1.5-0.5B-Chat",
+      "path": "/root/siton-data-1f55405a64d24fe2819a81c90df30517/assignment_A/Qwen1.5-0.5B-Chat",
+      "cases": {
+        "tc_calc": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 11470,
+          "inference_time_ms": 11470,
+          "status": "success"
+        },
+        "tc_read": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 242,
+          "inference_time_ms": 242,
+          "status": "error"
+        },
+        "tc_search": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 661,
+          "inference_time_ms": 661,
+          "status": "error"
+        },
+        "tc_table": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 25000,
+          "inference_time_ms": 25000,
+          "status": "error"
+        },
+        "tc_convert": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 1121,
+          "inference_time_ms": 1121,
+          "status": "error"
+        },
+        "tc_code": {
+          "tool_correct": false,
+          "args_correct": false,
+          "fully_correct": false,
+          "detail": "no tool_calls in response",
+          "elapsed_ms": 1620,
+          "inference_time_ms": 1620,
+          "status": "error"
+        }
+      },
+      "metrics": {
+        "total_cases": 6,
+        "parse_success_rate": 0.167,
+        "tool_accuracy": 0.0,
+        "args_accuracy": 0.0,
+        "avg_inference_ms": 6686,
+        "total_elapsed_ms": 40113
+      }
+    }
+  },
+  "summary_matrix": {
+    "tool_accuracy": {
+      "Qwen3.5-4B": 0.833,
+      "Qwen3-1.7B": 0.5,
+      "Qwen1.5-0.5B-Chat": 0.0
+    },
+    "args_accuracy": {
+      "Qwen3.5-4B": 0.5,
+      "Qwen3-1.7B": 0.5,
+      "Qwen1.5-0.5B-Chat": 0.0
+    },
+    "parse_success_rate": {
+      "Qwen3.5-4B": 1.0,
+      "Qwen3-1.7B": 0.833,
+      "Qwen1.5-0.5B-Chat": 0.167
+    },
+    "avg_inference_ms": {
+      "Qwen3.5-4B": 8815,
+      "Qwen3-1.7B": 7149,
+      "Qwen1.5-0.5B-Chat": 6686
+    }
+  },
+  "completed_at": "2026-07-09T10:25:26+08:00"
+}

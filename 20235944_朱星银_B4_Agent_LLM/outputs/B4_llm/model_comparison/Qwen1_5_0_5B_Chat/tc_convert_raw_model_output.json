@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"Hello World\",\"tool_calls\":[\"file_reader\"]}",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "ValueError",
+    "message": "tool call must be an object"
+  },
+  "generated_at": "2026-07-09T10:25:23+08:00"
+}

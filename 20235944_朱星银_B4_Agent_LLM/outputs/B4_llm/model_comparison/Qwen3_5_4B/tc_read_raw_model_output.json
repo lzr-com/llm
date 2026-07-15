@@ -1,0 +1,21 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"call_001\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"test.txt\",\n        \"max_chars\": null\n      }\n    }\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "test.txt",
+          "max_chars": null
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:23:20+08:00"
+}

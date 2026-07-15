@@ -1,0 +1,21 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"\",\"tool_calls\":[{\"name\":\"read_and_convert\",\"args\":{\"path\":\"docs/agent_intro.txt\",\"target_format\":\"json\"}}]}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "read_and_convert",
+        "args": {
+          "path": "docs/agent_intro.txt",
+          "target_format": "json"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-01T09:16:27+08:00"
+}

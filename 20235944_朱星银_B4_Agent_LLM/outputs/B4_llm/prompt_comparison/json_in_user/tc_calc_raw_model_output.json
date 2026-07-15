@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"23 乘以 17 加 9 等于 398。计算过程：23 × 17 = 391，391 + 9 = 398。\",\"tool_calls\":[]}\n",
+  "parsed_candidate": {
+    "content": "23 乘以 17 加 9 等于 398。计算过程：23 × 17 = 391，391 + 9 = 398。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:22:12+08:00"
+}

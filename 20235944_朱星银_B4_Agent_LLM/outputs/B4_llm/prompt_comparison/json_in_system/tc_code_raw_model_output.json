@@ -1,0 +1,12 @@
+{
+  "mode": "prompt_json",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"1 到 100 的和可以通过等差数列求和公式计算：\\n\\nS = n * (a1 + an) / 2\\n其中 n = 100, a1 = 1, an = 100\\n\\nS = 100 * (1 + 100) / 2 = 100 * 101 / 2 = 5050\\n\\n所以 1 到 100 的和是 5050。\",\n  \"tool_calls\": []\n}\n",
+  "parsed_candidate": {
+    "content": "1 到 100 的和可以通过等差数列求和公式计算：\n\nS = n * (a1 + an) / 2\n其中 n = 100, a1 = 1, an = 100\n\nS = 100 * (1 + 100) / 2 = 100 * 101 / 2 = 5050\n\n所以 1 到 100 的和是 5050。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-09T10:21:22+08:00"
+}

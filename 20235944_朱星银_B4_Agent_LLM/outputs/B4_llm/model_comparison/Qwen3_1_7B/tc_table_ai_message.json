@@ -1,0 +1,15 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "table_analyzer",
+      "args": {
+        "path": "data/tables/sample.csv",
+        "max_rows_preview": 100,
+        "describe": true
+      }
+    }
+  ]
+}
